@@ -1,0 +1,13 @@
+# macOS / archive junk
+__MACOSX/
+.DS_Store
+
+# Build artifacts
+*.o
+*.exe
+
+# Compiled HW binaries
+HW1/bp_main
+HW2/cacheSim
+HW3/dflow_calc
+HW4/sim_main
