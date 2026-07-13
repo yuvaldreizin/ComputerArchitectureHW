@@ -1,0 +1,34 @@
+{
+  "categories": [
+    {
+      "name": "ubsan_official",
+      "passed": 2,
+      "failed": 0,
+      "failures": []
+    },
+    {
+      "name": "ubsan_deterministic",
+      "passed": 30,
+      "failed": 0,
+      "failures": []
+    },
+    {
+      "name": "ubsan_random_small",
+      "passed": 200,
+      "failed": 0,
+      "failures": []
+    },
+    {
+      "name": "ubsan_random_large",
+      "passed": 15,
+      "failed": 0,
+      "failures": []
+    },
+    {
+      "name": "ubsan_api_harness",
+      "passed": 36,
+      "failed": 0,
+      "failures": []
+    }
+  ]
+}

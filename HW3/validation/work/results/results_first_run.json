@@ -1,0 +1,92 @@
+{
+  "overall": "FAIL",
+  "manifest_hash": "6d4c87c166bd6670fe8d8021c03815b80341ebb18bdefb6aff96a533af94c25a",
+  "quick_mode": false,
+  "categories": [
+    {
+      "name": "official",
+      "gating": true,
+      "passed": 2,
+      "failed": 0,
+      "warns": [],
+      "failures": []
+    },
+    {
+      "name": "deterministic",
+      "gating": true,
+      "passed": 30,
+      "failed": 0,
+      "warns": [],
+      "failures": []
+    },
+    {
+      "name": "api_harness",
+      "gating": true,
+      "passed": 37,
+      "failed": 0,
+      "warns": [],
+      "failures": []
+    },
+    {
+      "name": "random_small",
+      "gating": true,
+      "passed": 2200,
+      "failed": 0,
+      "warns": [],
+      "failures": []
+    },
+    {
+      "name": "random_large",
+      "gating": true,
+      "passed": 98,
+      "failed": 6,
+      "warns": [],
+      "failures": [
+        {
+          "id": "large_073",
+          "reason": "stdout mismatch"
+        },
+        {
+          "id": "large_075",
+          "reason": "stdout mismatch"
+        },
+        {
+          "id": "large_077",
+          "reason": "exit=1; stdout mismatch"
+        },
+        {
+          "id": "large_079",
+          "reason": "stdout mismatch"
+        },
+        {
+          "id": "large_080",
+          "reason": "stdout mismatch"
+        },
+        {
+          "id": "large_081",
+          "reason": "stdout mismatch"
+        }
+      ]
+    },
+    {
+      "name": "stress",
+      "gating": true,
+      "passed": 6,
+      "failed": 0,
+      "warns": [
+        "timing ok: t25k=0.10s t100k=0.18s ratio=1.9"
+      ],
+      "failures": []
+    },
+    {
+      "name": "community_secondary",
+      "gating": false,
+      "passed": 256,
+      "failed": 0,
+      "warns": [
+        "community expected outputs agree with oracle on all 256 sampled cases"
+      ],
+      "failures": []
+    }
+  ]
+}

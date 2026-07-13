@@ -11,3 +11,15 @@ HW1/bp_main
 HW2/cacheSim
 HW3/dflow_calc
 HW4/sim_main
+
+# Python cache / debug symbols
+__pycache__/
+*.pdb
+
+# HW3 regenerable work material (fixtures re-extractable from CompArchTests.zip;
+# work/ holds staging binaries and scratch, except the results evidence)
+HW3/validation/fixtures/
+HW3/validation/work/*
+!HW3/validation/work/results/
+HW3/.claude-work/official/
+HW3/.claude-work/baseline/

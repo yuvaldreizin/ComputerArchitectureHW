@@ -1,0 +1,12 @@
+[
+ {
+  "name": "stress",
+  "gating": true,
+  "passed": 6,
+  "failed": 0,
+  "warns": [
+   "timing ok: t25k=0.30s t100k=0.31s ratio=1.0"
+  ],
+  "failures": []
+ }
+]

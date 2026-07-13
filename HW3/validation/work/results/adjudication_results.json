@@ -1,0 +1,176 @@
+{
+  "cases": {
+    "large_073": {
+      "n_insts": 100000,
+      "paths": {
+        "A_fixed_files": {
+          "expected_sha256": "a0b440045e105d84929059287b29c48fe3ff2ba4f49e7ff3835691edf63a40f3",
+          "run_sha256": [
+            "a0b440045e105d84929059287b29c48fe3ff2ba4f49e7ff3835691edf63a40f3",
+            "a0b440045e105d84929059287b29c48fe3ff2ba4f49e7ff3835691edf63a40f3",
+            "a0b440045e105d84929059287b29c48fe3ff2ba4f49e7ff3835691edf63a40f3",
+            "a0b440045e105d84929059287b29c48fe3ff2ba4f49e7ff3835691edf63a40f3",
+            "a0b440045e105d84929059287b29c48fe3ff2ba4f49e7ff3835691edf63a40f3"
+          ],
+          "bit_identical": true,
+          "pass": 5,
+          "fail": 0
+        },
+        "B_frozen_local_unique": {
+          "pass": 5,
+          "fail": 0,
+          "failures": []
+        },
+        "C_frozen_onedrive_shared": {
+          "pass": 5,
+          "fail": 0,
+          "failures": []
+        }
+      }
+    },
+    "large_075": {
+      "n_insts": 111319,
+      "paths": {
+        "A_fixed_files": {
+          "expected_sha256": "42fc0fd335dba763d2eb98796fc1d389e0f0d90ffc68864c2e8e5057f50ec89b",
+          "run_sha256": [
+            "42fc0fd335dba763d2eb98796fc1d389e0f0d90ffc68864c2e8e5057f50ec89b",
+            "42fc0fd335dba763d2eb98796fc1d389e0f0d90ffc68864c2e8e5057f50ec89b",
+            "42fc0fd335dba763d2eb98796fc1d389e0f0d90ffc68864c2e8e5057f50ec89b",
+            "42fc0fd335dba763d2eb98796fc1d389e0f0d90ffc68864c2e8e5057f50ec89b",
+            "42fc0fd335dba763d2eb98796fc1d389e0f0d90ffc68864c2e8e5057f50ec89b"
+          ],
+          "bit_identical": true,
+          "pass": 5,
+          "fail": 0
+        },
+        "B_frozen_local_unique": {
+          "pass": 5,
+          "fail": 0,
+          "failures": []
+        },
+        "C_frozen_onedrive_shared": {
+          "pass": 5,
+          "fail": 0,
+          "failures": []
+        }
+      }
+    },
+    "large_077": {
+      "n_insts": 200000,
+      "paths": {
+        "A_fixed_files": {
+          "expected_sha256": "a1ba8a198afcb4939e3ccabfb3867dd9976035b5cd3bd4d3f0cc8875d340b92d",
+          "run_sha256": [
+            "a1ba8a198afcb4939e3ccabfb3867dd9976035b5cd3bd4d3f0cc8875d340b92d",
+            "a1ba8a198afcb4939e3ccabfb3867dd9976035b5cd3bd4d3f0cc8875d340b92d",
+            "a1ba8a198afcb4939e3ccabfb3867dd9976035b5cd3bd4d3f0cc8875d340b92d",
+            "a1ba8a198afcb4939e3ccabfb3867dd9976035b5cd3bd4d3f0cc8875d340b92d",
+            "a1ba8a198afcb4939e3ccabfb3867dd9976035b5cd3bd4d3f0cc8875d340b92d"
+          ],
+          "bit_identical": true,
+          "pass": 5,
+          "fail": 0
+        },
+        "B_frozen_local_unique": {
+          "pass": 5,
+          "fail": 0,
+          "failures": []
+        },
+        "C_frozen_onedrive_shared": {
+          "pass": 5,
+          "fail": 0,
+          "failures": []
+        }
+      }
+    },
+    "large_079": {
+      "n_insts": 44777,
+      "paths": {
+        "A_fixed_files": {
+          "expected_sha256": "f05cfd216d93f25df7880203ff4602e87796f58797bf54278a15b299f3a623e6",
+          "run_sha256": [
+            "f05cfd216d93f25df7880203ff4602e87796f58797bf54278a15b299f3a623e6",
+            "f05cfd216d93f25df7880203ff4602e87796f58797bf54278a15b299f3a623e6",
+            "f05cfd216d93f25df7880203ff4602e87796f58797bf54278a15b299f3a623e6",
+            "f05cfd216d93f25df7880203ff4602e87796f58797bf54278a15b299f3a623e6",
+            "f05cfd216d93f25df7880203ff4602e87796f58797bf54278a15b299f3a623e6"
+          ],
+          "bit_identical": true,
+          "pass": 5,
+          "fail": 0
+        },
+        "B_frozen_local_unique": {
+          "pass": 5,
+          "fail": 0,
+          "failures": []
+        },
+        "C_frozen_onedrive_shared": {
+          "pass": 5,
+          "fail": 0,
+          "failures": []
+        }
+      }
+    },
+    "large_080": {
+      "n_insts": 58416,
+      "paths": {
+        "A_fixed_files": {
+          "expected_sha256": "16091c014faea7d39aaa197a4c244a04439b14cd748769fb3dd63e2399f13c95",
+          "run_sha256": [
+            "16091c014faea7d39aaa197a4c244a04439b14cd748769fb3dd63e2399f13c95",
+            "16091c014faea7d39aaa197a4c244a04439b14cd748769fb3dd63e2399f13c95",
+            "16091c014faea7d39aaa197a4c244a04439b14cd748769fb3dd63e2399f13c95",
+            "16091c014faea7d39aaa197a4c244a04439b14cd748769fb3dd63e2399f13c95",
+            "16091c014faea7d39aaa197a4c244a04439b14cd748769fb3dd63e2399f13c95"
+          ],
+          "bit_identical": true,
+          "pass": 5,
+          "fail": 0
+        },
+        "B_frozen_local_unique": {
+          "pass": 5,
+          "fail": 0,
+          "failures": []
+        },
+        "C_frozen_onedrive_shared": {
+          "pass": 5,
+          "fail": 0,
+          "failures": []
+        }
+      }
+    },
+    "large_081": {
+      "n_insts": 200000,
+      "paths": {
+        "A_fixed_files": {
+          "expected_sha256": "1fad0f6dafa26bc04fcbc1ecae3dfba1bf2b07b491a6ab28fc617537e26d74e3",
+          "run_sha256": [
+            "1fad0f6dafa26bc04fcbc1ecae3dfba1bf2b07b491a6ab28fc617537e26d74e3",
+            "1fad0f6dafa26bc04fcbc1ecae3dfba1bf2b07b491a6ab28fc617537e26d74e3",
+            "1fad0f6dafa26bc04fcbc1ecae3dfba1bf2b07b491a6ab28fc617537e26d74e3",
+            "1fad0f6dafa26bc04fcbc1ecae3dfba1bf2b07b491a6ab28fc617537e26d74e3",
+            "1fad0f6dafa26bc04fcbc1ecae3dfba1bf2b07b491a6ab28fc617537e26d74e3"
+          ],
+          "bit_identical": true,
+          "pass": 5,
+          "fail": 0
+        },
+        "B_frozen_local_unique": {
+          "pass": 5,
+          "fail": 0,
+          "failures": []
+        },
+        "C_frozen_onedrive_shared": {
+          "pass": 5,
+          "fail": 0,
+          "failures": []
+        }
+      }
+    }
+  },
+  "total_runs": 90,
+  "total_pass": 90,
+  "manifest_after": "6d4c87c166bd6670fe8d8021c03815b80341ebb18bdefb6aff96a533af94c25a",
+  "verdict": "ALL_RERUNS_PASS"
+}

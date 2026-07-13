@@ -1,0 +1,27 @@
+Reading the opcodes latency info from lat.dat ... Got latency for 32 opcodes
+Reading the program file trace.in ... Found 200000 instructions
+getProgDepth()==150890
+getDepDepth(0)==0
+getInstDeps(0)=={-1,-1}
+getDepDepth(19999)==15088
+getInstDeps(19999)=={19987,19994}
+getDepDepth(39999)==30166
+getInstDeps(39999)=={39987,39994}
+getDepDepth(59999)==45258
+getInstDeps(59999)=={59987,59994}
+getDepDepth(79999)==60363
+getInstDeps(79999)=={79987,79994}
+getDepDepth(99999)==75444
+getInstDeps(99999)=={99987,99994}
+getDepDepth(119999)==90499
+getInstDeps(119999)=={119955,119962}
+getDepDepth(139999)==105621
+getInstDeps(139999)=={139987,139994}
+getDepDepth(159999)==120713
+getInstDeps(159999)=={159987,159994}
+getDepDepth(179999)==135791
+getInstDeps(179999)=={179987,179994}
+getDepDepth(199999)==150883
+getInstDeps(199999)=={199987,199994}
+getDepDepth(199999)==150883
+getInstDeps(199999)=={199987,199994}

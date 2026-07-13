@@ -1,0 +1,12 @@
+[
+ {
+  "name": "community_secondary",
+  "gating": false,
+  "passed": 256,
+  "failed": 0,
+  "warns": [
+   "community expected outputs agree with oracle on all 256 sampled cases"
+  ],
+  "failures": []
+ }
+]

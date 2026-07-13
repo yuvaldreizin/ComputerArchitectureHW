@@ -1,0 +1,11 @@
+Reading the opcodes latency info from lat.dat ... Got latency for 32 opcodes
+Reading the program file trace.in ... Found 4 instructions
+getProgDepth()==20
+getDepDepth(0)==0
+getDepDepth(1)==9
+getDepDepth(2)==10
+getDepDepth(3)==19
+getInstDeps(0)=={-1,-1}
+getInstDeps(1)=={0,0}
+getInstDeps(2)=={1,1}
+getInstDeps(3)=={2,2}
